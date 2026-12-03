@@ -15,6 +15,8 @@ export const collectionSources=[
  {id:'ashby-airbound',label:'Airbound · Official Ashby board',kind:'ashby',url:'https://api.ashbyhq.com/posting-api/job-board/airbound?includeCompensation=true',company:'Airbound'},
  {id:'greenhouse-instalily',label:'InstaLILY · Official Greenhouse board',kind:'greenhouse',url:'https://boards-api.greenhouse.io/v1/boards/instalilyai/jobs?content=true',company:'InstaLILY'},
  {id:'greenhouse-alarm',label:'Alarm.com · Official Greenhouse board',kind:'greenhouse',url:'https://boards-api.greenhouse.io/v1/boards/alarmcom/jobs?content=true',company:'Alarm.com'},
+ {id:'greenhouse-botauto',label:'Bot Auto · Official Greenhouse board',kind:'greenhouse',url:'https://boards-api.greenhouse.io/v1/boards/botauto/jobs?content=true',company:'Bot Auto'},
+ {id:'greenhouse-striveworks',label:'Striveworks · Official Greenhouse board',kind:'greenhouse',url:'https://boards-api.greenhouse.io/v1/boards/striveworks/jobs?content=true',company:'Striveworks'},
  {id:'employment-news',label:'Employment News · Government discovery',kind:'employment',url:'https://employmentnews.gov.in/newemp/AllJobs.aspx?k=All',company:'Employment News'},
  {id:'upsc-notices',label:'UPSC · Official recruitment notices',kind:'upsc',url:'https://upsc.gov.in/recruitment/recruitment-advertisement',company:'UPSC'},
 ] as const;
